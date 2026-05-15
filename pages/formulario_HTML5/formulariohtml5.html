@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Formularios Html5</title>
+</head>
+
+<body style="background-color:rgba(1, 237, 1, 0.264);">
+    <header>
+        <h1 style="font-family: cursive;color:brown ; text-align: center;">Formulario HTML5</h1>
+    </header>
+    <nav style="font-family: 'Courier New', Courier, monospace;">
+        <a href="../../index.html ">
+            Home
+        </a>
+        <a href="../objetivos/objetivo.html">
+            Objetivo
+        </a>
+        <a href="../intereses/intereses.html">
+            Interesés
+        </a>
+        <a href="../contactos/contacto.html">
+            Contactos
+        </a>
+        <a href="../busquedas/buscar.html">
+            Buscar
+        </a>
+        <a href="../horarios/horario.html">
+            Horario
+        </a>
+        <a href="../publicaciones/publicaciones.html ">
+            Publicaciones
+        </a>
+        <a href="../formularios/formulario.html ">
+            Formularios
+        </a>
+        <a href="../multimedia/multimedia.html">
+            Multimedia
+        </a>
+        <a href="#">
+            FormularioHTML5
+        </a>
+    </nav>
+    <section class="formulario" style="font-family: cursive;">
+
+        <h2 style="color: chocolate;font-family: cursive; background-color: lightgreen;">Formulario de Búsqueda</h2>
+
+        <form method="GET" action="/pages/publicaciones/publicaciones.html">
+
+            <label for="tema">Tema:</label>
+
+            <input type="text" id="tema" name="tema" placeholder="Ingrese un tema" required minlength="3" maxlength="30"
+                style="border-color: gold;">
+
+            <button type="submit" style="border-color: aqua;">Buscar</button>
+
+        </form>
+    </section>
+
+    <section class="formulario" style="font-family: cursive;">
+        <h2 style="color: chocolate;font-family: cursive; background-color: lightgreen;">Formulario Select</h2>
+
+        <form method="GET" action="/pages/publicaciones/publicaciones.html">
+
+            <label for="lenguaje">Lenguaje:</label>
+
+            <select id="lenguaje" name="lenguaje" required style="border-color: gold;">
+
+                <option value="">Seleccione</option>
+
+                <option value="HTML">HTML</option>
+
+                <option value="CSS">CSS</option>
+
+                <option value="JavaScript">JavaScript</option>
+            </select>
+
+            <button type="submit" style="border-color: aqua;">Enviar</button>
+        </form>
+    </section>
+
+    <section class="formulario" style="font-family: cursive;">
+
+        <h2 style="color: chocolate;font-family: cursive; background-color: lightgreen;">Formulario Checkbox</h2>
+
+        <form method="GET" action="/pages/intereses/intereses.html" style="text-align: center;">
+
+            <p>Seleccione intereses:</p>
+
+            <input type="checkbox" name="intereses[]" value="HTML"> HTML <br>
+
+            <input type="checkbox" name="intereses[]" value="CSS"> CSS <br>
+
+            <input type="checkbox" name="intereses[]" value="JavaScript"> JavaScript <br>
+
+            <input type="checkbox" name="intereses[]" value="Diseño Web"> Diseño Web <br><br>
+
+            <button type="submit" style="border-color: aqua;">Enviar</button>
+
+        </form>
+
+    </section>
+    <section class="formulario" style="font-family: cursive;">
+
+        <h2 style="color: chocolate;font-family: cursive; background-color: lightgreen">Formulario Fecha</h2>
+
+        <form method="GET" action="/pages/horarios/horario.html">
+
+            <label for="fecha">Seleccione una fecha:</label>
+
+            <input type="date" id="fecha" name="fecha" required style="border-color: gold;">
+
+            <button type=" submit" style="border-color: aqua;">Registrar</button>
+
+        </form>
+
+    </section>
+    <section class="formulario" style="font-family: cursive;">
+
+        <h2 style="color: chocolate;font-family: cursive; background-color: lightgreen">Formulario de Contacto</h2>
+
+        <form method="GET" action="/pages/contactos/contacto.html">
+
+            <label for="nombre">Nombre:</label>
+
+            <input type="text" id="nombre" name="nombre" placeholder="Ingrese su nombre" required minlength="3"
+                maxlength="40" style="border-color: gold;">
+
+            <br><br>
+            <label for="correo">Correo:</label>
+
+            <input type="email" id="correo" name="correo" placeholder="Ingrese su correo" required
+                style="border-color: gold;">
+
+            <br><br>
+
+            <label for="asunto">Asunto:</label>
+
+            <input type="text" id="asunto" name="asunto" placeholder="Ingrese asunto" required
+                style="border-color: gold;">
+
+            <br><br>
+            <label for="mensaje">Mensaje:</label>
+
+            <br>
+
+            <textarea id="mensaje" name="mensaje" rows="5" cols="40"></textarea>
+            <br><br>
+            <button type="submit" style="border-color: aqua;">Enviar</button>
+
+        </form>
+
+    </section>
+    <section class="formulario" style="font-family: cursive;">
+
+        <h2 style="color: chocolate;font-family: cursive; background-color: lightgreen">Login Simulado</h2>
+
+        <form method="GET" action="resultado-login.html">
+
+            <label for="correo">Correo:</label>
+
+            <input type="email" id="correo" name="correo" placeholder="Ingrese su correo" required
+                style="border-color: gold;">
+
+            <br><br>
+
+            <label for="password">Contraseña:</label>
+
+            <input type="password" id="password" name="password" placeholder="Ingrese contraseña" required minlength="8"
+                maxlength="16" pattern="(?=.*[A-Za-z])(?=.*\d)(?=.*[@$!%*?&.#_-])[A-Za-z\d@$!%*?&.#_-]{8,16}"
+                title="Debe incluir letras, números y un carácter especial" style="border-color: gold;">
+
+            <br><br>
+
+            <button type="submit" style="border-color: aqua;">Iniciar Sesión</button>
+
+        </form>
+
+    </section>
+
+    <footer style="text-align: end;font-family: cursive;color: cornflowerblue;">
+        <p>Creado por Klay Manzanillas</p>
+        <p>Clase de Fundamentos Web-HTML Semántico</p>
+    </footer>
+
+</body>
+
+</html>
